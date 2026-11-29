@@ -63,11 +63,11 @@
     "elmSafeVirtualDom": {
       "flake": false,
       "locked": {
-        "lastModified": 1793912830,
-        "narHash": "sha256-fmcPV6D69JrTNCuIBvv5USVvf3JueR9vCtghHhE7URc=",
+        "lastModified": 1795074139,
+        "narHash": "sha256-32mBSqmMzxYdWHwgjGov+z4hSdl3nmy4hTKTpioyxBI=",
         "owner": "lydell",
         "repo": "elm-safe-virtual-dom",
-        "rev": "bbe7e0309253647090a7e54ff7b42b382fd3a439",
+        "rev": "636efe30f286218e2db0a3eb8fc596264bbd5708",
         "type": "github"
       },
       "original": {
