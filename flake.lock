@@ -97,11 +97,11 @@
     "lydellElmBrowser": {
       "flake": false,
       "locked": {
-        "lastModified": 1792074235,
-        "narHash": "sha256-agT9pLRryIyu6NxNPKKWM6L8B7kDijDuALFHO5VqjXA=",
+        "lastModified": 1795459688,
+        "narHash": "sha256-4Q0Nma+yLMJ+lCTs3XdgSuaodlExNdKvqhYBk6HZU9c=",
         "owner": "lydell",
         "repo": "browser",
-        "rev": "63de763b416b5938b79141d1410ef4a737a03bef",
+        "rev": "78a2e0a0f6d51b2dfcb9f1e744e0e44056d974f0",
         "type": "github"
       },
       "original": {
