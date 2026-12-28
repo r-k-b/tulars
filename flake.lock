@@ -3,11 +3,11 @@
     "elm-review-tool-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1789837244,
-        "narHash": "sha256-yDSjNGhWMd8ULiRiDOD41SRXJZmyvcYa46ZHIQ+6xhQ=",
+        "lastModified": 1795813910,
+        "narHash": "sha256-bQVfRB0fmHZY87KCUHrysCvvroElyyH5gJIUZLyEfa4=",
         "owner": "jfmengels",
         "repo": "node-elm-review",
-        "rev": "b158d0651643db599920477be6ae27e28b7bffcd",
+        "rev": "3875407e90817a1c7cf9f9ca7a6c04dc2edec99e",
         "type": "github"
       },
       "original": {
