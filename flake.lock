@@ -151,11 +151,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797163448,
-        "narHash": "sha256-UFmqybeAS9e4fEs/Xl8/tfrKgUm4DYK+ZQwL7P7keqA=",
+        "lastModified": 1797739115,
+        "narHash": "sha256-t2DU0KuMTmkB42cLmrTuX5ybc+D4C+hAaqRNZVrbQSk=",
         "owner": "jeslie0",
         "repo": "mkElmDerivation",
-        "rev": "8c896aa123911609b0d966cb11601ac963ab5cda",
+        "rev": "32791a8f6388334faa13683cd7ee531879b9bb8f",
         "type": "github"
       },
       "original": {
